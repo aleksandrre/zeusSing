@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  /* Modal colors */
+  --modal-body-background: #f3f2f7;
+  --modal-header-background: #ffffff;
+  --modal-footer-background: #ffffff;
+  --modal-body-in-the-body-background: #ffffff;
+  --modal-header-text-h1: #1783b2;
+  --modal-header-text-h2: #646677;
+
+  /* Button colors */
+  --primary-button-background: #e9f7fd;
+  --primary-button-stroke: #1eafed;
+  --primary-button-text: #1eafed;
+  --secondary-button-background: #ffffff;
+  --secondary-button-text: #23242a;
+  --neutral-button-text: #646677;
+
+  /* Neutral */
+  --neutral-dark: #4b4d59;
+
+  /* Base */
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Scrollbar styling for modal body */
+.modal-body-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal-body-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.modal-body-scroll::-webkit-scrollbar-thumb {
+  background: #c4c4c4;
+  border-radius: 3px;
+}
+
+.modal-body-scroll::-webkit-scrollbar-thumb:hover {
+  background: #a0a0a0;
+}
